@@ -6,6 +6,17 @@
     <description>FoodMapper updates</description>
     <language>en</language>
     <item>
+      <title>Version 0.2.1</title>
+      <sparkle:releaseNotesLink>https://foodmapper.app/release-notes/0.2.1.html</sparkle:releaseNotesLink>
+      <sparkle:version>71</sparkle:version>
+      <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <link>https://github.com/RichardStoker-USDA/FoodMapper/releases/tag/v0.2.1</link>
+      <pubDate>Mon, 28 Dec 2026 21:15:25 -0800</pubDate>
+      <enclosure url="https://github.com/RichardStoker-USDA/FoodMapper/releases/download/v0.2.1/FoodMapper.dmg" sparkle:edSignature="HDQls4lKBmO0AyLtjaSnFr1lh9yEC+p6HretKFzddltMJfRdGQdqNHkhE5831in/rOtjRj5WkSBaZyqDj26hAA==" length="23737048" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 0.2.0</title>
       <sparkle:releaseNotesLink>https://foodmapper.app/release-notes/0.2.0.html</sparkle:releaseNotesLink>
       <sparkle:version>65</sparkle:version>
