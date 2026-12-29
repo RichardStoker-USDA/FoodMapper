@@ -4,6 +4,7 @@ channels = ["conda-forge"]
 name = "site"
 platforms = ["osx-arm64"]
 version = "0.1.0"
+exclude-newer = "7d"
 
 [tasks]
 dev = "npx astro dev"

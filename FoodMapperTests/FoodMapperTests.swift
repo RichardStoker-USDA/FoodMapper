@@ -6,6 +6,16 @@ private extension XCTestCase {
     var isolatedApplicationSupport: URL { FoodMapperStorage.applicationSupportURL }
 }
 
+final class UpdateConfigurationTests: XCTestCase {
+    func testUpdatesUseTheProductionFeedWithoutPackageInstallation() throws {
+        let info = try XCTUnwrap(Bundle.main.infoDictionary)
+        XCTAssertEqual(info["SUFeedURL"] as? String, "https://foodmapper.app/appcast.xml")
+        XCTAssertEqual(info["SUAllowsPackageUpdates"] as? Bool, false)
+        let key = try XCTUnwrap(info["SUPublicEDKey"] as? String)
+        XCTAssertEqual(Data(base64Encoded: key)?.count, 32)
+    }
+}
+
 final class CSVParserTests: XCTestCase {
     private let csvURL = URL(fileURLWithPath: "/tmp/foodmapper-parser.csv")
     private let tsvURL = URL(fileURLWithPath: "/tmp/foodmapper-parser.tsv")

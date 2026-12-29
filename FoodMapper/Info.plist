@@ -6,6 +6,8 @@
 	<string>https://foodmapper.app/appcast.xml</string>
 	<key>SUPublicEDKey</key>
 	<string>mq2xN59P4Lwa/ohMoMmwfpv1nO0Msz3pWC3h8NQAjgo=</string>
+	<key>SUAllowsPackageUpdates</key>
+	<false/>
 	<key>SUEnableAutomaticChecks</key>
 	<true/>
 	<key>SUScheduledCheckInterval</key>
