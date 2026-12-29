@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.1 (2026-12-28)
+
+### Security
+
+- Updated Sparkle to 2.11.1 and disabled installer packages for in-app updates. Sparkle continues to use the signed disk image. The Mac download still installs FoodMapper in your Applications folder without an administrator password.
+- Updated Swift Crypto to 4.5.2 and patched dependencies used to build the website.
+
+---
+
 ## 0.2.0 (2026-11-10)
 
 More ways to load data, provider-assisted matching in Advanced mode, and a smaller experimental model set.
